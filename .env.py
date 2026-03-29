@@ -1,0 +1,8 @@
+"""
+OpenAI credentials
+"""
+
+OPENAI_API_KEY = "OPENAI_OR_LANGSMITH_KEY_HEREproj-cBx7smXFGWFxBNZKeNpr9Btnf4F_RgOOPhDqAzAhdBy9K-cirtXZhpD64FPZKPeDCGEmNKCp48T3BlbkFJgi9eYhCn6rnFQGOwCG4q4GCpghv0SBdGunp8a7LmiPehUg2O3gy1tVp1DFzSns4ppJJnFrn2oA"
+
+# For agent evaluation
+langSmith_api_key = "LANGSMITH_KEY_HEREpt_5dfac7c77ea54d3fb2ebcb653d9a14a8_65157159cf"
